@@ -1,20 +1,20 @@
 {
-  "name": "sentences",
-  "package": "sentences",
-  "version": "1.0.0",
-  "title": "مكتبة sentences — مكتبة sentences للغة APL للغة APL",
-  "description": "مكتبة sentences للغة APL. كلمات عربية للغة APL تلف حزمة sentences.",
-  "entry": "sentences_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "sentences"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "sentences"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-sentences"
+ "name": "sentences",
+ "package": "sentences",
+ "version": "1.0.0",
+ "title": "مكتبة sentences للغة APL",
+ "description": "مكتبة sentences للغة APL. كلمات عربية للغة APL تلف حزمة sentences.",
+ "entry": "sentences_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "sentences"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "sentences"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-sentences"
 }
