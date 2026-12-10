@@ -3,7 +3,7 @@
  "package": "sentences",
  "version": "1.0.0",
  "title": "مكتبة sentences للغة APL",
- "description": "مكتبة sentences للغة APL. كلمات عربية للغة APL تلف حزمة sentences.",
+ "description": "تقطيع النصوص لفقرات وجمل بأسماء عربية: النطاقات والفواصل.",
  "entry": "sentences_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
